@@ -1,0 +1,46 @@
+
+h1 {
+color:#0000cc;
+font-family:times new roman;
+font-size:25px;
+text-align:center;
+text-decoration:underline;
+}
+p {
+color:#555555;
+font-family:verdana;
+text-align:justify;
+ }
+ 
+.subrayado {
+    color:#00aa00;
+    text-decoration: underline;
+    }
+
+.tachado {
+    color:#00aa00;
+    text-decoration: line-through;
+}
+#cabecera {
+font-family:Times New Roman;
+font-size:30px;
+text-align:left;
+color:#0000ff;
+background-color:#bbbbbb;
+}
+#cuerpo {
+font-family:Arial;
+font: size 20px;
+text-align:center;
+color:hsl(115, 100%, 50%);
+background-color:#bd3636;
+}
+
+#pie {
+font-family:Verdana;
+font-size:10px;
+text-align:right;
+color:hsl(323, 100%, 58%);
+background-color:hsl(335, 75%, 76%);
+}
+
